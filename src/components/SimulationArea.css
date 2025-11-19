@@ -1,0 +1,36 @@
+.simulation-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background-color: #fafafa;
+  border-radius: 8px;
+  min-height: 400px;
+}
+
+.simulation-svg {
+  background-color: white;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.projectile {
+  transition: none;
+  animation: none;
+}
+
+.landing-marker {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
